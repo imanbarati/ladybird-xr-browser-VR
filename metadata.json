@@ -1,0 +1,6 @@
+{
+  "name": "Ladybird XR",
+  "description": "Spatial port of the Ladybird Browser with a custom LibWeb HTML/CSS layout engine, LibGfx rasterizer, LibJS sandbox, multi-tab WebContent processes, and 3D DOM inspector in XR Blocks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
